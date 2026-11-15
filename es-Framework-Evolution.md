@@ -43,6 +43,7 @@ Según la página pública del framework de la base:
 | 2026-10-31 | Gelpy adopta los gates del framework base |
 | 2026-11-08 | La versión 1.0 se documenta en este sitio |
 | 2026-11-09 | Los agentes se organizan como una oficina de startup: dos jefes, cargos de oficina, equipos sin jefe y un Product Designer |
+| 2026-11-14 | Un estándar de documentación para cada repo: un conjunto de documentos, diagramas Mermaid, nombres y nunca valores, y el gate `check:docs` (ADR-0021) |
 
 ## Lecciones aprendidas
 

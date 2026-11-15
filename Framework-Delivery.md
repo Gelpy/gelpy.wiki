@@ -11,9 +11,10 @@ These rules come from ADR-0005 and ADR-0008.
 
 ## Pull request gates
 
-These rules come from ADR-0011, ADR-0015, ADR-0017, and ADR-0018.
+These rules come from ADR-0011, ADR-0015, ADR-0017, ADR-0018, and ADR-0021.
 
 - The local CI runs every step: audit, tests, lint, build, and a dry-run deploy. Its evidence is posted as a PR comment for the head commit.
+- `check:docs` checks the repo's documents against the [documentation standard](Framework-Documentation-Standard), in the local CI of each repo that has adopted it.
 - The SonarCloud quality gate.
 - gitleaks secret scanning.
 - Coverage of 90% minimum, with a 95% target.
@@ -72,5 +73,6 @@ flowchart TB
 ## Related pages
 
 - [Work Items and sprints](Framework-Work-Items)
+- [Documentation standard](Framework-Documentation-Standard)
 - [Owner rules and safety](Framework-Rules)
 - [Architecture overview](Architecture-Overview)
