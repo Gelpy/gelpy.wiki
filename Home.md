@@ -1,16 +1,18 @@
 # Gelpy Engineering
 
-Gelpy connects general-services professionals with people who need help, with safety and trust.
+Gelpy is being built to connect general-services professionals with people who need help, with safety and trust. Gelpy is in pre-launch and has no customers. "In production" means deployed in the production environment, where the team tests it before the launch. Sign-up is by invitation only, and the website is not promoted.
 
-This site holds Gelpy's public engineering documentation. It covers high-level architecture, data flow, security posture, and the engineering method. Phase 1 builds the application base only.
+This site holds Gelpy's public engineering documentation. It covers what works in production, high-level architecture, data flow, quality, security posture, and the engineering method. Phase 1 builds the application base only.
 
 ## Start here
 
+- [What works in production](Product-Overview): what works in the production environment today, and what is planned.
 - [Architecture overview](Architecture-Overview): components, platform, environments, and release flow.
 - [Data flow](Architecture-Data-Flow): how requests and data move through the system.
 - [App shell](Architecture-App-Shell): navigation, onboarding, languages, and themes in the app.
 - [Security overview](Security-Overview): security posture and data-handling rules.
 - [Identity and sign-in](Security-Identity): registration, sign-in, the admin console, and identity data.
+- [Quality overview](Quality-Overview): how every change is tested and checked before production.
 - [Agentic framework](Framework-Overview): the working method that builds Gelpy, with one human owner and a team of AI agents.
 - [Documentation rules](Contributing-Documentation-Rules): how these docs grow and what may be published.
 
