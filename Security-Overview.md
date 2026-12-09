@@ -4,7 +4,7 @@ Gelpy handles accounts and personal data, so security is part of every change fr
 
 > **Status**
 >
-> The Phase 1 base is in production; Phase 1 closes on 2026-11-29. The rules on this page already apply to every Gelpy repository. Product capabilities marked as planned are not live yet.
+> The Phase 1 base is in production, and so is the Phase 2 marketplace, since release 0.6.0 (2026-11-28). The rules on this page already apply to every Gelpy repository. Product capabilities marked as planned are not live yet.
 
 ## Guiding frameworks
 
@@ -33,6 +33,14 @@ These guide the design. They are not a certification.
 - Passwords, confirmation links, and sessions are stored only as hashes.
 - Refresh tokens rotate on every use and stop working after sign-out.
 - The admin console accepts only admins, with separate console sessions.
+
+## Delegated access for assistants
+
+A person's AI assistant can only read, and only what the app already shows that person, after consent per permission. The connector is by invitation, for admitted accounts only, and the person or the team can revoke it at any time. The API checks every delegated request and denies by default. See [Assistant connector](Security-Assistant-Connector) and its [runbook](Security-Assistant-Connector-Runbook) for revocation, key rotation, and token incidents.
+
+## Personal data and deletion
+
+A person can delete the account from the app, from the website's page, or by email. Gelpy locks it at once, gives 7 days to cancel, and then removes it, keeping only what the law requires. See [Account deletion](Marketplace-Account-Deletion).
 
 See [Identity and sign-in](Security-Identity) for the flows and the status of each one, and [Fingerprint unlock and passkeys](Security-Biometrics-Passkeys) for those two methods.
 

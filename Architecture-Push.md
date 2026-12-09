@@ -17,7 +17,7 @@ This page describes how Gelpy sends push notifications: how people opt in, how d
 | An identical send repeated within 10 minutes returns the stored send | Planned |
 | Deleting the stored token when a device is revoked | Planned |
 | Console roles and permissions | Production since 2026-11-15 |
-| A transactional type for the marketplace pilot | Planned |
+| A transactional type for Gelp notices, `booking.updates` | Production since release 0.6.0 (2026-11-28) |
 | Deactivated accounts leave the audiences | Planned |
 
 ## Notification type and opt-in

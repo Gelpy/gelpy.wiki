@@ -1,16 +1,16 @@
 # Notificaciones
 
-Gelpy avisa a las personas de tres formas: una notificación push en la app de Android, un correo y un código por SMS. El lado técnico de las push está en [Notificaciones push](es-Architecture-Push).
+Gelpy avisa a las personas de cuatro formas: una notificación push en la app de Android, un aviso en la campana de la app, un correo y un código por SMS. El lado técnico de las push está en [Notificaciones push](es-Architecture-Push).
 
 > **Estado**
 >
-> Las push están en producción desde el 2026-11-08: en el build de producción de Android y en la consola de administración. El correo de invitación de registro y los correos del Libro de Reclamaciones están en producción desde el 2026-11-15. Los cambios previstos están al final de esta página.
+> Las push están en producción desde el 2026-11-08: en la app de Android y en la consola de administración. El correo de invitación de registro y los correos del Libro de Reclamaciones están en producción desde el 2026-11-15. Los avisos sobre los Gelps (push, correo y la campana) salieron con el marketplace en la versión 0.6.0 (2026-11-28). Los cambios previstos están al final de esta página.
 
 ## Quién puede hacer qué
 
 | Acción | Gelpie o Gelper | Equipo |
 |--------|-----------------|--------|
-| Encender o apagar "Novedades de Gelpy" | Sí, en Android | — |
+| Encender o apagar "Novedades de Gelpy" o los avisos de Gelps | Sí, en Android | — |
 | Recibir una push | Con el tipo encendido, en un dispositivo Android con sesión en Gelpy | — |
 | Recibir correos de cuenta | Sí | — |
 | Ver el alcance y enviar una push desde la consola | — | Sí |
@@ -18,8 +18,10 @@ Gelpy avisa a las personas de tres formas: una notificación push en la app de A
 
 ## Push en la app
 
-- Hoy hay un solo tipo de push: "Novedades de Gelpy", noticias sobre Gelpy. Es publicitaria, así que se activa por elección y empieza apagada.
-- Su interruptor está en Perfil, en Notificaciones.
+- Hay dos tipos de push:
+  - "Novedades de Gelpy", noticias sobre Gelpy. Es publicitaria, así que se activa por elección y empieza apagada.
+  - Los avisos sobre los Gelps (`booking.updates`): un Gelp solicitado, confirmado, rechazado o cancelado. Son transaccionales, así que empiezan encendidos, y la persona puede apagarlos. Su texto nunca lleva una dirección, un teléfono, un correo ni la nota del Gelp.
+- Los interruptores están en Perfil, en Notificaciones.
 - Android pide el permiso de notificaciones cuando hace falta: en el paso de la bienvenida en Android 13 o más nuevo, y cuando la persona enciende el interruptor.
 - Las push funcionan solo en la app de Android. La versión web de la app no tiene la fila de notificaciones. Las push en el navegador y en iOS están fuera del alcance.
 - "Cerrar sesión" también detiene las push a ese dispositivo.
@@ -46,10 +48,15 @@ sequenceDiagram
 - Un envío de la consola siempre es una push, nunca un correo.
 - El historial muestra cada envío. Los estados de entrega pasan de enviado a entregado o fallido cuando se lee el historial o cuando el equipo presiona "Actualizar estados".
 
+## La campana
+
+La campana de la app guarda los avisos sobre los Gelps de la persona, con la cuenta de los no leídos. Los avisos no llevan texto libre ni datos personales. Ver [Reservas](es-Marketplace-Bookings).
+
 ## Correos y SMS
 
-- **Correos de cuenta**, nunca de marketing: el link de confirmación, el aviso al dueño de un correo que ya tiene cuenta (solo mientras el registro está abierto) y la invitación de registro. Siguen la marca Gelpy, y un token de un link nunca llega a un log del servidor.
+- **Correos de cuenta**, nunca de marketing: el link de confirmación, el aviso al dueño de un correo que ya tiene cuenta (solo mientras el registro está abierto) la invitación de registro, la recuperación de contraseña, y el acuse y la constancia de la eliminación de la cuenta. Siguen la marca Gelpy, y un token de un link nunca llega a un log del servidor.
 - **Correos del Libro de Reclamaciones:** la copia de un reclamo y la respuesta del equipo. Ver [Libro de Reclamaciones](es-Product-Complaints-Book).
+- **Correos de los Gelps:** cada evento de un Gelp, con el texto aprobado, el día y un botón a la app, sin datos personales ni id en el enlace.
 - **SMS:** solo el código que verifica un teléfono.
 
 ## Lo que ve la persona cuando algo falla
@@ -63,7 +70,7 @@ sequenceDiagram
 ## Previsto
 
 - Un envío repetido por error sale una sola vez.
-- Avisos sobre las reservas, un segundo tipo de push encendido por defecto que se puede apagar, para el piloto del marketplace.
+- Las push en el idioma de quien las recibe.
 
 ## Páginas relacionadas
 

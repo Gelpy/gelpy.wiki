@@ -4,7 +4,7 @@ La consola de administración es donde el equipo de Gelpy opera la plataforma. E
 
 > **Estado**
 >
-> En producción desde el 2026-11-07, con el módulo de Push desde el 2026-11-08 y los demás módulos desde el 2026-11-15. Los módulos previstos están al final de esta página.
+> En producción desde el 2026-11-07. La consola 0.9.0 está en producción desde el 2026-12-09. Los módulos del marketplace llegaron con la versión 0.6.0 (2026-11-28), el pedido por correo de una eliminación de cuenta con la 0.7.0 (2026-12-08), el interruptor del marketplace con la 0.8.0 (2026-12-08), y las cuentas admitidas del conector de asistentes con la 0.9.0. Lo previsto está al final de esta página.
 
 ## Quién entra
 
@@ -25,24 +25,31 @@ flowchart TD
 
 ## Qué hace hoy
 
-| Módulo | Qué hace |
-|--------|----------|
-| Push: Enviar | Redacta una push, muestra a cuántas personas y dispositivos llega y la envía tras una confirmación. Ver [Notificaciones](es-Product-Notifications) |
-| Push: Historial | Lista cada envío con su remitente, su audiencia y sus conteos de entrega, y actualiza los estados cuando se pide |
-| Acceso | El Super admin decide quién del equipo entra a la consola, arma roles a partir de permisos y los asigna a los miembros del equipo. Solo el Super admin ve este módulo |
-| Usuarios del app | Encuentra una cuenta de la app por su correo exacto, y la desactiva o la activa con un motivo tras una confirmación. Ver [Cuentas y perfil](es-Product-Accounts) |
-| Invitaciones de registro | Invita a una persona a crear una cuenta de la app mientras el registro está cerrado, y reenvía o revoca una invitación |
-| Configuración de la plataforma | Abre o cierra el registro, pausa el inicio de sesión de la app por mantenimiento y enciende o apaga la búsqueda asistida. Solo el Super admin cambia esta configuración |
-| Libro de Reclamaciones | Lee, responde, exporta e imprime cada reclamo, y reenvía un correo de respuesta que no se pudo enviar. Ver [Libro de Reclamaciones](es-Product-Complaints-Book) |
-| Categorías, Funciones, Idiomas de la app | El catálogo que usará el piloto del marketplace: los oficios y servicios, los detalles del trabajo y los idiomas |
-| Proveedores | El registro de los servicios externos que Gelpy paga o usa |
+El menú tiene cinco grupos: Inicio; Marketplace; Personas; Atención; y Administración.
+
+| Grupo | Módulo | Qué hace |
+|-------|--------|----------|
+| Marketplace | Calificaciones | Revisa las calificaciones en ambas direcciones: publica o retiene un comentario, deja una calificación fuera de un promedio, borra un comentario y conserva sus estrellas, y muestra las fotos de una calificación. Ver [Calificación](es-Marketplace-Rating) |
+| Marketplace | Fotos de trabajos | Revisa las fotos de trabajos de los Gelpers y sus títulos, primero las reportadas, y quita una. Ver [Directorio y fotos](es-Marketplace-Directory-Photos) |
+| Marketplace | Categorías, Funciones | El catálogo: los oficios y servicios, los detalles del trabajo y qué oficios admiten emergencias. Ver [Categorías](es-Marketplace-Categories) |
+| Marketplace | Panel del marketplace | La medición del marketplace, solo como conteos. Ver [Medición](es-Marketplace-Measurement) |
+| Marketplace | Proveedores | El registro de los servicios externos que Gelpy paga o usa |
+| Personas | Usuarios del app | Encuentra una cuenta de la app por su correo exacto, muestra su plan, y la desactiva o la activa con un motivo tras una confirmación. «Pedir borrado» registra una eliminación de cuenta pedida por correo. Ver [Cuentas y perfil](es-Product-Accounts) y [Eliminación de cuenta](es-Marketplace-Account-Deletion) |
+| Personas | Invitaciones | Invita a una persona a crear una cuenta de la app mientras el registro está cerrado, con un plan, y reenvía o revoca una invitación. Ver [Invitaciones y planes](es-Marketplace-Invitations) |
+| Atención | Libro de Reclamaciones | Lee, responde, exporta e imprime cada reclamo, reenvía un correo de respuesta que no se pudo enviar y registra un reclamo que llegó por correo. Ver [Libro de Reclamaciones](es-Product-Complaints-Book) |
+| Atención | Push: Enviar, Historial | Redacta y envía una push tras una confirmación, y lista cada envío con sus conteos de entrega. Ver [Notificaciones](es-Product-Notifications) |
+| Administración | Acceso | El Super admin decide quién del equipo entra a la consola, arma roles a partir de permisos y los asigna a los miembros del equipo. Solo el Super admin ve este módulo |
+| Administración | Plataforma | Abre o cierra el registro, pausa el inicio de sesión de la app por mantenimiento, enciende o apaga la búsqueda asistida y fija el modo del marketplace (`off`, `invited`, `on`). Ver [Visión general del marketplace](es-Marketplace-Overview) |
+| Administración | Idiomas de la app | Los idiomas de la app |
+| Administración | Asistentes › Cuentas admitidas | La lista de cuentas que pueden conectar un asistente, con quién agregó cada una y cuándo. La lista está vacía, y su permiso, `assistants:admit`, no lo tiene ningún rol. Ver [Conector de asistentes](es-Security-Assistant-Connector) |
 
 Cada persona ve solo los módulos y las acciones que sus roles permiten; un módulo sin el permiso lo dice. Cada envío y cada cambio registra quién lo hizo, y ningún log ni registro de auditoría guarda un correo.
 
 ## Previsto
 
-- **Invitaciones al piloto**, para las personas invitadas al piloto del marketplace. Ver [Piloto del marketplace](es-Product-Marketplace-Pilot).
-- **Registrar un reclamo que llega por correo** en el Libro de Reclamaciones.
+- **Revisión automática de los comentarios de las calificaciones con IA**, con la revisión del equipo como respaldo. Se está construyendo. Ver [Calificación](es-Marketplace-Rating).
+- **Revocar el acceso de una persona al marketplace.**
+- **Headquarters:** la vista de oficina del equipo de agentes corre solo en la consola de test. La consola de producción no la lee. Ver [Headquarters](es-Framework-Headquarters).
 
 ## Páginas relacionadas
 
