@@ -24,7 +24,7 @@ Gelpy se está construyendo para conectar a profesionales de servicios generales
 | La app de Gelpy en la web | Gelpies y Gelpers | Desde el 2026-11-03; la app 0.8.0 desde el 2026-12-09 |
 | La app de Gelpy en Android | Gelpies y Gelpers | En la pista de prueba interna de Google Play desde el 2026-12-07 (build 0.7.0, paquete `app.gelpy.android`), para las cuentas propias del equipo. No es pública en Google Play. Los cambios de la app le llegan como actualizaciones por aire para su build nativo; los cambios que necesitan un build nativo nuevo esperan al siguiente |
 | El sitio web | Cualquiera | Desde el 2026-11-08; el sitio 0.10.0 desde el 2026-12-09, con los textos legales fechados el 2026-12-08 |
-| La consola de administración | El equipo de Gelpy | Desde el 2026-11-07; la consola 0.9.0 desde el 2026-12-09. Ver [Consola de administración](es-Product-Console) |
+| La consola de administración | El equipo de Gelpy | Desde el 2026-11-07; la consola 0.9.1 desde el 2026-12-09. Ver [Consola de administración](es-Product-Console) |
 
 ## Qué funciona hoy en producción
 

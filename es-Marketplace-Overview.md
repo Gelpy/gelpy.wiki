@@ -23,12 +23,14 @@ Las horas son hora de Lima, en formato de 12 horas con a. m. y p. m. Los textos 
 |--------|----------|--------|
 | Libro de Reclamaciones | Un reclamo o una queja sin cuenta, respondido en 15 días hábiles | [Libro de Reclamaciones](es-Product-Complaints-Book) |
 | Perfil del Gelper | Un asistente de tres pasos que arma el perfil público | [Perfil del Gelper](es-Marketplace-Gelper-Profile) |
-| Categorías | El catálogo de oficios y servicios, y la búsqueda asistida | [Categorías](es-Marketplace-Categories) |
+| Categorías | El catálogo de oficios y servicios | [Categorías](es-Marketplace-Categories) |
+| Búsqueda asistida | Las palabras del cliente se convierten en un oficio, mediante un modelo de IA | [Búsqueda asistida](es-Marketplace-Assisted-Search) |
 | Directorio y fotos | Explorar, el perfil público, las direcciones del cliente y las fotos de trabajos | [Directorio y fotos](es-Marketplace-Directory-Photos) |
 | Reservas | «Solicitar Gelp», los estados de un Gelp y sus avisos | [Reservas](es-Marketplace-Bookings) |
 | Contacto | El teléfono y el correo, visibles solo en un Gelp confirmado | [Revelación del contacto](es-Marketplace-Contact) |
 | Cierre con QR | Un código de un solo uso que cierra el Gelp | [Cierre con QR](es-Marketplace-Qr-Closing) |
 | Calificación | Estrellas y un comentario revisado de cada parte | [Calificación](es-Marketplace-Rating) |
+| Revisión de comentarios | Los estados de un comentario, y la revisión con IA con una persona como respaldo (en curso) | [Revisión de comentarios](es-Marketplace-Comment-Review) |
 | Medición | Conteos de uso, nunca quién | [Medición](es-Marketplace-Measurement) |
 | Invitaciones | La invitación de registro con un plan, Lite o Pro | [Invitaciones y planes](es-Marketplace-Invitations) |
 | Eliminación de cuenta | La ventana de 7 días para cancelar, la purga y «Cuenta eliminada» | [Eliminación de cuenta](es-Marketplace-Account-Deletion) |

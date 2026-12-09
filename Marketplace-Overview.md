@@ -23,12 +23,14 @@ Times are Lima time, shown in 12 hours with a.m. and p.m. The app's visible text
 |--------|--------------|------|
 | Complaints book | A claim or a complaint without an account, answered within 15 business days | [Complaints book](Product-Complaints-Book) |
 | Gelper profile | A three-step wizard that builds the public profile | [Gelper profile](Marketplace-Gelper-Profile) |
-| Categories | The catalog of trades and services, and the assisted search | [Categories](Marketplace-Categories) |
+| Categories | The catalog of trades and services | [Categories](Marketplace-Categories) |
+| Assisted search | The client's words become one trade, through an AI model | [Assisted search](Marketplace-Assisted-Search) |
 | Directory and photos | Explorar, the public profile, client addresses, and work photos | [Directory and photos](Marketplace-Directory-Photos) |
 | Bookings | «Solicitar Gelp», the states of a Gelp, and its notices | [Bookings](Marketplace-Bookings) |
 | Contact | The phone and email, shown only in a confirmed Gelp | [Contact reveal](Marketplace-Contact) |
 | QR closing | A one-use code that closes the Gelp | [QR closing](Marketplace-Qr-Closing) |
 | Rating | Stars and a reviewed comment from each party | [Rating](Marketplace-Rating) |
+| Comment review | The states of a comment, and the AI review with a person as the fallback (in progress) | [Comment review](Marketplace-Comment-Review) |
 | Measurement | Counts of use, never who | [Measurement](Marketplace-Measurement) |
 | Invitations | The sign-up invitation with a plan, Lite or Pro | [Invitations and plans](Marketplace-Invitations) |
 | Account deletion | The 7-day cancel window, the purge, and «Cuenta eliminada» | [Account deletion](Marketplace-Account-Deletion) |
